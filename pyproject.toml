@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bpe-tokenizer"
+version = "0.1.0"
+description = "A zero-dependency byte-level Byte Pair Encoding (BPE) tokenizer for Python"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = ["tokenizer", "bpe", "byte-pair-encoding", "nlp"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
